@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 88" role="img" aria-label="よろずやリフォーム 大阪府・工務店">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 88" role="img" aria-label="よろず家リフォーム 大阪府・工務店">
   <!-- マーク -->
   <g transform="translate(6,12)">
     <g fill="none" stroke="#4f6f3d" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
@@ -11,7 +11,7 @@
   </g>
   <!-- ロゴタイプ(Webフォント環境で表示。印刷入稿時はアウトライン化推奨) -->
   <text x="82" y="50" font-family="'Shippori Mincho','Hiragino Mincho ProN',serif"
-        font-size="32" font-weight="600" letter-spacing="2" fill="#4f6f3d">よろずやリフォーム</text>
+        font-size="32" font-weight="600" letter-spacing="2" fill="#4f6f3d">よろず家リフォーム</text>
   <text x="84" y="72" font-family="'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN',sans-serif"
         font-size="12" letter-spacing="6" fill="#7ba05b">大阪府 ・ 工務店</text>
 </svg>
